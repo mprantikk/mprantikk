@@ -100,3 +100,8 @@ Recognition: Star Achiever Award (ShopUp, Q1 and Q2 2023) and Commando Award (Gr
 <p align="center">
   <a href="mailto:mprantikk@gmail.com">mprantikk@gmail.com</a> · <a href="https://mprantikk.github.io/">mprantikk.github.io</a> · <a href="https://www.linkedin.com/in/mprantikk">LinkedIn</a>
 </p>
+
+<p align="center">
+  <img src="assets/mp-mark.svg" alt="MP logo" width="44"><br>
+  <sub>Transforming data into actionable insights</sub>
+</p>
