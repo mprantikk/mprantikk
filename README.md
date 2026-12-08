@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero.svg" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ I also build my own tools, like Perfexio, and I write about how to judge AI-gene
 ## Impact
 
 <p align="center">
-  <img src="assets/impact.svg" alt="Impact: 100+ reports and 8+ dashboards at Porter. 98% of QA error-free, 79% less time to benchmark one site, about 60% of manual tasks removed, 40% data management gain, 30% portfolio expansion, 20% productivity gain, 15% HR data accuracy gain." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"><img src="assets/impact.svg" alt="Impact: 100+ reports and 8+ dashboards at Porter. 98% of QA error-free, 79% less time to benchmark one site, about 60% of manual tasks removed, 40% data management gain, 30% portfolio expansion, 20% productivity gain, 15% HR data accuracy gain." width="100%"></picture>
 </p>
 
 Benchmarking one site at Commure used to take 24 man hours (three working days). It now takes 5. QA used to be fully manual. A Retool integrity-check failure panel and a Firebase-hosted review panel now handle about 98% of it without errors.
@@ -38,7 +38,7 @@ At ShopUp I automated HR reporting end to end: about 30 automated reports that s
 ## What I work with
 
 <p align="center">
-  <img src="assets/toolkit.svg" alt="Toolkit: Power BI, DAX, Tableau, Metabase, Excel VBA, PostgreSQL, SQL Server, Snowflake, Python, Retool, Notion, Linear, data governance, team leadership." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.svg"><img src="assets/toolkit.svg" alt="Toolkit: Power BI, DAX, Tableau, Metabase, Excel VBA, PostgreSQL, SQL Server, Snowflake, Python, Retool, Notion, Linear, data governance, team leadership." width="100%"></picture>
 </p>
 
 ## Selected work
