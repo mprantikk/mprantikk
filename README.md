@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg?v=2" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
+  <img src="assets/hero.svg?v=3" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
 </p>
 
 <p align="center">
@@ -102,6 +102,5 @@ Recognition: Star Achiever Award (ShopUp, Q1 and Q2 2023) and Commando Award (Gr
 </p>
 
 <p align="center">
-  <img src="assets/mp-mark.svg" alt="MP logo" width="44"><br>
-  <sub>Transforming data into actionable insights</sub>
+  <img src="assets/mp-logo.svg" alt="Masud Parvej, Data Operations &amp; Analytics" width="340">
 </p>
