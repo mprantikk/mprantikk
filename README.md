@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-signature.svg" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
+  <img src="assets/hero-signature.svg?v=3" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
 </p>
 
 <p align="center">
@@ -12,7 +12,13 @@
   <a href="mailto:mprantikk@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="46"></a>
 </p>
 
+<p align="center">
+  <img src="assets/skills-strip.svg" alt="Skills: SQL, Python, Power BI and DAX, dbt, Apache Airflow, Snowflake, PostgreSQL, Tableau, DuckDB, Retool, Google Cloud, data governance, data QA." width="100%">
+</p>
+
 ## About
+
+<img src="assets/id-card.svg" alt="ID card: Masud Parvej, Lead, Data Ops" width="230" align="right">
 
 I lead data operations at Commure, a healthcare technology company focused on revenue cycle management. When I joined, revenue benchmarking did not exist as a process. I built it from scratch with a small team: the workflows, the QA, the system setup, and the data operations around it. We have since benchmarked revenue for 400+ sites. Today I work across three pods: Revenue Benchmarking, Rev Ops, and Launch QBR.
 
@@ -29,6 +35,10 @@ I also build my own tools, like Perfexio, and I write about how to judge AI-gene
 
 <p align="center">
   <img src="assets/impact.svg?v=2" alt="Impact: 100+ reports and 8+ dashboards at Porter. 98% of QA error-free, 79% less time to benchmark one site, about 60% of manual tasks removed, 40% data management gain, 30% portfolio expansion, 20% productivity gain, 15% HR data accuracy gain." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/pipeline.svg" alt="How a benchmark comes together at Commure: Collect EHR data, clean it in Python, check it with GPT-assisted QA, report in about 5 man-hours instead of 24." width="100%">
 </p>
 
 Benchmarking one site at Commure used to take 24 man hours (three working days). It now takes 5. QA used to be fully manual. A Retool integrity-check failure panel and a Firebase-hosted review panel now handle about 98% of it without errors.
