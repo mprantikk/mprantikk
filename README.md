@@ -18,8 +18,6 @@
 
 ## About
 
-<img src="assets/id-card.svg?v=2" alt="ID card: Masud Parvej, Lead, Data Ops" width="230" align="right">
-
 I lead data operations at Commure, a healthcare technology company focused on revenue cycle management. When I joined, revenue benchmarking did not exist as a process. I built it from scratch with a small team: the workflows, the QA, the system setup, and the data operations around it. We have since benchmarked revenue for 400+ sites. Today I work across three pods: Revenue Benchmarking, Rev Ops, and Launch QBR.
 
 Before Commure I worked in logistics (Porter), e-commerce and fintech (ShopUp), and FMCG (Grameen Danone Foods). That is 6+ years of turning messy operational data into reports people actually use.
@@ -30,6 +28,10 @@ I also build my own tools, like Perfexio, and I write about how to judge AI-gene
 - **Open to:** remote roles in business intelligence, analytics, and data operations
 - **Studying:** M.Sc. in Data Science and Analytics, East West University (expected June 2028)
 - **Certified:** Microsoft PL-300, ICAgile ICP-A, CSCA, Google Data Analytics, Data Governance (University of Washington)
+
+<p align="center">
+  <img src="assets/id-card.svg?v=3" alt="ID card: Masud Parvej, Lead, Data Ops" width="220">
+</p>
 
 ## Impact
 
