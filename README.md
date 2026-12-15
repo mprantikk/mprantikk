@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero-signature.svg?v=3" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
+  <img src="assets/hero-signature.svg?v=4" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
 </p>
 
 <p align="center">
