@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="assets/hero-mp.svg" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
+  <img src="assets/hero-navy.svg" alt="Masud Parvej, Lead, Data Ops at Commure. Revenue analytics, automation, and BI." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://mprantikk.github.io/"><img src="assets/btn-portfolio.svg" alt="Portfolio" height="46"></a>
+  <a href="https://mprantikk.github.io/"><img src="assets/btn-portfolio.svg?v=2" alt="Portfolio" height="46"></a>
   &nbsp;
-  <a href="https://mprantikk.github.io/resume/"><img src="assets/btn-resume.svg" alt="Resume" height="46"></a>
+  <a href="https://mprantikk.github.io/resume/"><img src="assets/btn-resume.svg?v=2" alt="Resume" height="46"></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/mprantikk"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="46"></a>
+  <a href="https://www.linkedin.com/in/mprantikk"><img src="assets/btn-linkedin.svg?v=2" alt="LinkedIn" height="46"></a>
   &nbsp;
-  <a href="mailto:mprantikk@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="46"></a>
+  <a href="mailto:mprantikk@gmail.com"><img src="assets/btn-email.svg?v=2" alt="Email" height="46"></a>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ I also build my own tools, like Perfexio, and I write about how to judge AI-gene
 ## Impact
 
 <p align="center">
-  <img src="assets/impact.svg?v=2" alt="Impact: 100+ reports and 8+ dashboards at Porter. 98% of QA error-free, 79% less time to benchmark one site, about 60% of manual tasks removed, 40% data management gain, 30% portfolio expansion, 20% productivity gain, 15% HR data accuracy gain." width="100%">
+  <img src="assets/impact.svg?v=3" alt="Impact: 100+ reports and 8+ dashboards at Porter. 98% of QA error-free, 79% less time to benchmark one site, about 60% of manual tasks removed, 40% data management gain, 30% portfolio expansion, 20% productivity gain, 15% HR data accuracy gain." width="100%">
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ At ShopUp I automated HR reporting end to end: about 30 automated reports that s
 ## What I work with
 
 <p align="center">
-  <img src="assets/toolkit.svg?v=2" alt="Toolkit: Power BI, DAX, Tableau, Metabase, Excel VBA, PostgreSQL, SQL Server, Snowflake, Python, Retool, Notion, Linear, data governance, team leadership." width="100%">
+  <img src="assets/toolkit.svg?v=3" alt="Toolkit: Power BI, DAX, Tableau, Metabase, Excel VBA, PostgreSQL, SQL Server, Snowflake, Python, Retool, Notion, Linear, data governance, team leadership." width="100%">
 </p>
 
 ## Selected work
@@ -106,7 +106,7 @@ Recognition: Star Achiever Award (ShopUp, Q1 and Q2 2023) and Commando Award (Gr
 ## Say hello
 
 <p align="center">
-  <img src="assets/footer.svg" alt="Let's turn data into growth. Open to remote roles." width="100%">
+  <img src="assets/footer.svg?v=2" alt="Let's turn data into growth. Open to remote roles." width="100%">
 </p>
 
 <p align="center">
